@@ -4,7 +4,6 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Files;
-import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.time.Duration;
 import java.util.Properties;
@@ -36,13 +35,12 @@ public class BaseTest {
     public void setUp() throws IOException {
 
         config = new Properties();
-        FileInputStream fileInputStream = new FileInputStream("D:\\Softwares\\B69_Framework\\resources\\config.properties");
+        FileInputStream fileInputStream = new FileInputStream("B69_Framework/resources/config.properties");
         config.load(fileInputStream);
 
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-        driver.get(config.getProperty("QA_URL"));
     }
 
     @AfterMethod
