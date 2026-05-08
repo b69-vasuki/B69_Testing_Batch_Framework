@@ -1,18 +1,18 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 6, Failures: 2, Errors: 0, Skipped: 2, Time elapsed: 40.808 s <<< FAILURE! - in TestSuite
-verifyRegistrationScreenTitle(com.facebook.tests.RegistrationTestComponent)  Time elapsed: 0.756 s  <<< FAILURE!
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 2, Time elapsed: 143.841 s <<< FAILURE! - in TestSuite
+verifyRegistrationScreenTitle(com.facebook.tests.RegistrationTestComponent)  Time elapsed: 2.98 s  <<< FAILURE!
 java.lang.AssertionError: expected [Get started on Facebook.] but found [Facebook]
-	at com.facebook.tests.RegistrationTestComponent.verifyRegistrationScreenTitle(RegistrationTestComponent.java:32)
+	at com.facebook.tests.RegistrationTestComponent.verifyRegistrationScreenTitle(RegistrationTestComponent.java:29)
 
-fillRegForm1(com.facebook.tests.RegistrationTestComponent)  Time elapsed: 11.63 s  <<< FAILURE!
+fillRegForm1(com.facebook.tests.RegistrationTestComponent)  Time elapsed: 15.159 s  <<< FAILURE!
 org.openqa.selenium.TimeoutException: 
 Expected condition failed: waiting for visibility of element located by By.xpath: //div[@role='listbox']//div[@role='option' and normalize-space()='2027'] (tried for 10 second(s) with 500 milliseconds interval)
 Build info: version: '4.18.1', revision: 'b1d3319b48'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.139, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Vasuki\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58605}, goog:processID: 6100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58605/devtoo..., se:cdpVersion: 147.0.7727.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 481af62cc5a24aaf010c2121fe852915
-	at com.facebook.tests.RegistrationTestComponent.fillRegForm1(RegistrationTestComponent.java:57)
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 150.0.2, moz:accessibilityChecks: false, moz:buildID: 20260506140522, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 34852, moz:profile: C:\Users\Vasuki\AppData\Loc..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 664ae0e3-9e44-471a-8d4a-ad2db8704ef1
+	at com.facebook.tests.RegistrationTestComponent.fillRegForm1(RegistrationTestComponent.java:54)
 

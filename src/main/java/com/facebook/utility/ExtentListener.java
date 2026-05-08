@@ -20,7 +20,7 @@ public class ExtentListener implements ITestListener {
         String testName = result.getMethod().getMethodName();
         String description = result.getMethod().getDescription();
 
-        test = extent.createTest(testName + " <br> " + description);
+        test = extent.createTest(testName, description);
 
         test.info("Test Started: " + testName);
     }

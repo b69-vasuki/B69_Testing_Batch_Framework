@@ -1,18 +1,15 @@
 package com.facebook.tests;
 
 import org.testng.annotations.DataProvider;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import com.facebook.base.BaseTest;
 import com.facebook.model.RegistrationModel;
 import com.facebook.pages.LoginPageComponent;
 import com.facebook.pages.RegistrationPageComponent;
-import com.facebook.utility.ExtentListener;
 import com.facebook.utility.FakerUtil;
 import com.facebook.utility.RetryClass;
 
-@Listeners(ExtentListener.class)
 public class RegistrationTestComponent extends BaseTest {
 
     LoginPageComponent loginPage;

@@ -12,6 +12,7 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
@@ -28,7 +29,7 @@ public class BaseTest {
 
     @BeforeSuite
     public void startReport() {
-        extentReports = ExtentManager.getInstance(); 
+        extentReports = ExtentManager.getInstance();
     }
 
     @BeforeMethod
@@ -38,7 +39,15 @@ public class BaseTest {
         FileInputStream fileInputStream = new FileInputStream("B69_Framework/resources/config.properties");
         config.load(fileInputStream);
 
-        driver = new ChromeDriver();
+        String browser = System.getProperty("browser", "chrome");
+
+        if (browser.equalsIgnoreCase("chrome")) {
+            driver = new ChromeDriver();
+
+        } else if (browser.equalsIgnoreCase("firefox")) {
+            driver = new FirefoxDriver();
+        }
+
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
     }
